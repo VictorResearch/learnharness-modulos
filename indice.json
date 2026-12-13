@@ -1,4 +1,17 @@
 {
 	"formato": 1,
-	"modulos": []
+	"atualizado": "2026-12-13T14:18:19.768Z",
+	"modulos": [
+		{
+			"id": "tela-casos",
+			"versao": "1.1.0",
+			"interface": 1,
+			"app": ">=0.9.1 <0.10.0",
+			"arquivo": "tela-casos/tela-casos-1.1.0.lhmod",
+			"sha256": "3a37a5a90a70b8301c83c6e5fb525e5be3fed255c40c753755e775c6d5f076b4",
+			"tamanho": 259883,
+			"publicado": "2026-12-13",
+			"notas": "OSCE com foto, do seu jeito, em sequência e sem internet"
+		}
+	]
 }
